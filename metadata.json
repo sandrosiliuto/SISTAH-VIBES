@@ -1,0 +1,6 @@
+{
+  "name": "Sistah Vibes - Official Website",
+  "description": "Official interactive hub for Sistah Vibes (Karla León) - International DJ, Radio Host, Presenter, and Physiotherapist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
